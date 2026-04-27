@@ -1,0 +1,13 @@
+[tool.poetry]
+name = "python310-conflict-repro"
+version = "0.1.0"
+description = "Forter constraint-conflict repro for OXDEV-67183 — Python 3.10-only project, fix target requires 3.11+"
+authors = ["Yael <yael.bensaya@ox.security>"]
+
+[tool.poetry.dependencies]
+python = ">=3.10,<3.11"
+numpy = "1.22.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
